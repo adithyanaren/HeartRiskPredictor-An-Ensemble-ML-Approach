@@ -4,8 +4,14 @@ This project applies Machine Learning models to predict heart disease risk using
 Models include **Logistic Regression**, **Random Forest**, **XGBoost**, and a **Voting Ensemble**, all achieving high accuracy and balanced performance.
 
 ---
+<img width="481" height="660" alt="image" src="https://github.com/user-attachments/assets/5436a502-17ae-4ea4-86d8-c4fc33f2528d" />
+<img width="940" height="583" alt="image" src="https://github.com/user-attachments/assets/99da3af1-1f4a-44d7-99e5-3dd4032845f9" />
+
+
 
 ## 📂 Project Structure
+
+<img width="507" height="680" alt="image" src="https://github.com/user-attachments/assets/d5f78da6-9a5c-44d3-86f3-4b11916d5c6c" />
 
 ```
 data/
